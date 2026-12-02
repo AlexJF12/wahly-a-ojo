@@ -2,47 +2,41 @@
 title: "Spaghetti with Goya Seasoning"
 author: "Stan"
 course: "entree"
-servings: "4–6 servings"
-prep_time: "10 min"
-cook_time: "30 min"
+servings: "4 servings"
+prep_time: "2 min"
+cook_time: "15 min"
 gallery: "filler"
 ---
 
 # Spaghetti with Goya Seasoning
 
-Regular spaghetti and meat sauce, except a packet of Sazón turns the sauce orange-red and makes it taste like somebody's house. Adobo does the salting.
+Noodles, butter, and a packet of Sazón. That's it. It turns the whole pot orange and tastes way better than three ingredients should.
 
 ## Ingredients
 
 - 1 lb spaghetti
-- 1 lb ground beef
-- 1 onion, chopped
-- 3–4 cloves garlic, minced
-- 2 tbsp sofrito (optional, but good)
-- 1 can (15 oz) tomato sauce
-- 1 packet Sazón Goya (the one with culantro y achiote)
-- Goya Adobo, to taste
-- Olive oil
-- A splash of the pasta water
+- 4 tbsp butter (half a stick), more if you're feeling it
+- 1 packet Sazón Goya
+- Goya Adobo, a shake or two (optional)
 
 ## Instructions
 
-1. Get a pot of salted water going for the spaghetti. Meanwhile, brown the ground beef in a big pan with a little oil, breaking it up. Shake in some adobo while it cooks. Let it actually get some brown bits on the bottom — that's flavor.
+1. Boil a big pot of salted water and cook the spaghetti until it's just done — tender but still with a little bite.
 
-2. Push the beef to the side, add the onion, and cook until soft and sweet-smelling. Stir in the garlic and sofrito for a minute, until the kitchen smells right.
+2. Before you drain it, scoop out a mug of the pasta water.
 
-3. Add the tomato sauce and the Sazón packet. Watch it turn that orange-red color. Let it simmer 15–20 minutes, stirring now and then, until it's thick enough to coat a spoon.
+3. Drain the spaghetti and put it back in the warm pot. Add the butter and the Sazón.
 
-4. Cook the spaghetti until it's just barely done. Save a mug of the pasta water before you drain it.
+4. Toss it all together with a splash of the pasta water until the butter melts and every noodle is coated and glossy orange. Add more water a little at a time if it looks dry or clumpy.
 
-5. Toss the spaghetti right into the sauce with a splash of pasta water so everything gets glossy and coated. Taste — it probably wants a little more adobo. Done.
+5. Taste. If it needs more salt, a shake of Adobo. Eat it right out of the pot if nobody's looking.
 
 ## Peanut Gallery
 
-**Alex:** I need everyone to know there's no basil in this and it's still the best spaghetti in the book.
+**Alex:** Three ingredients and one of them is a packet. Stan understands the assignment.
 
-**Ben:** The Sazón packet is doing the work of an entire spice rack. MSG is in there. Respect it.
+**Ben:** Don't skip the pasta water. Without it the butter just sits in a puddle at the bottom and the Sazón clumps. With it, it turns into an actual sauce.
 
-**Tim:** Add a few chopped green olives and a spoonful of the brine at the end. Salty, a little sour, cuts through all that beef. Basically turns it into picadillo spaghetti.
+**Tim:** Parmesan on top. A lot of it. I'm not asking.
 
-**Alex:** Tim's not wrong, which is annoying.
+**Alex:** For once, Tim and I agree.
