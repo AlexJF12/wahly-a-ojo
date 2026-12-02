@@ -15,7 +15,7 @@ Noodles, butter, and Adobo. That's it. Garlicky, salty, buttery, and way better 
 ## Ingredients
 
 - 1 lb spaghetti
-- 4 tbsp butter (half a stick), more if you're feeling it
+- 2 tbsp butter
 - Goya Adobo, a few good shakes
 
 ## Instructions
