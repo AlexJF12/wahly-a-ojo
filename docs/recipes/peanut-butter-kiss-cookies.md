@@ -25,12 +25,12 @@ A bag of cookie mix and a bag of Hershey's Kisses. The only real skill involved 
 
 ## Peanut Gallery
 
-**Ben:** Step 1 is "read the bag." Alex has outsourced this recipe to Betty Crocker and I fully support it.
+**Ben:** I'm sorry, whose recipe is this? Because I'm pretty sure it says "Betty Crocker" right on the bag.
 
-**Carolyn:** Unwrap all the Kisses before the cookies come out. You have about a minute while they're soft, and you will not win a race against foil wrappers.
+**Tim:** Alex really put his name on "follow the instructions" and then added one step. One.
 
-**Tim:** Roll the dough balls in sugar before they go in the oven. Sparkly outside, little crunch, and now it looks like you tried.
+**Carolyn:** The one step is putting a candy on a cookie. Somebody call the James Beard people.
 
-**Ben:** Pop the tray in the fridge for ten minutes after the Kisses go on, or they slump into puddles.
+**Ben:** Next week, Alex's Original Cereal: pour it in a bowl, add milk.
 
-**Carolyn:** Some of us like the puddles.
+**Tim:** They're delicious, though. Credit to Betty.
